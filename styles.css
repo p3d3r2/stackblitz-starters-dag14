@@ -49,6 +49,10 @@ img {
   display: none;
 }
 
+.visible {
+  display: flex;
+}
+
 .section {
   min-height: 90vh;
   padding: 8px;
@@ -205,5 +209,9 @@ img {
   .navList {
     /* flex-direction: column; */
     display: none;
+  }
+
+  .hamburgerList {
+    display: flex; 
   }
 }
